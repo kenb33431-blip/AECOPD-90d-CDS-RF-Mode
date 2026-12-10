@@ -1,1 +1,10 @@
-# AECOPD-90d-CDS-RF-Mode
+numpy
+pandas
+scipy
+matplotlib
+scikit-learn
+lightgbm
+xgboost
+shap
+Pillow
+packaging
